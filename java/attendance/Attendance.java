@@ -1,5 +1,5 @@
 public class Attendance  {
-
+         public static double percentage(int attended, int total) {
         // CHANGED: Added validation
         if (total == 0 || total < attended) 
         {
@@ -14,4 +14,5 @@ public class Attendance  {
     public static void main(String[] args) {
         System.out.println("Attendance: " + percentage(18, 20) + "%");
     }
+}
 
